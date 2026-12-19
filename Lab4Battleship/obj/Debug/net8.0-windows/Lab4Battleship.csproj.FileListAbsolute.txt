@@ -1,0 +1,16 @@
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\obj\Debug\net8.0-windows\Lab4Battleship.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\obj\Debug\net8.0-windows\Lab4Battleship.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\obj\Debug\net8.0-windows\Lab4Battleship.AssemblyInfo.cs
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\obj\Debug\net8.0-windows\Lab4Battleship.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\bin\Debug\net8.0-windows\Lab4Battleship.exe
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\bin\Debug\net8.0-windows\Lab4Battleship.deps.json
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\bin\Debug\net8.0-windows\Lab4Battleship.runtimeconfig.json
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\bin\Debug\net8.0-windows\Lab4Battleship.runtimeconfig.dev.json
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\bin\Debug\net8.0-windows\Lab4Battleship.dll
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\bin\Debug\net8.0-windows\Lab4Battleship.pdb
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\obj\Debug\net8.0-windows\Lab4Battleship.dll
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\obj\Debug\net8.0-windows\refint\Lab4Battleship.dll
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\obj\Debug\net8.0-windows\Lab4Battleship.pdb
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\obj\Debug\net8.0-windows\Lab4Battleship.genruntimeconfig.cache
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\obj\Debug\net8.0-windows\ref\Lab4Battleship.dll
+C:\Users\user\Downloads\Telegram Desktop\Lab4Battleship-Interface-Bot-Improved\Lab4Battleship\obj\Debug\net8.0-windows\Lab4Batt.FFE97854.Up2Date
